@@ -1,0 +1,34 @@
+# --- macOS ---
+.DS_Store
+._*
+
+# --- Secrets: never commit credentials ---
+# Keep .env.example tracked as a template for required variables.
+.env
+.env.*
+!.env.example
+
+# --- Raw / unpublished data ---
+# Deliberately narrow: this portfolio commits published open datasets
+# (CSV/XLSX) on purpose, so only raw-data folders are excluded.
+raw/
+raw-data/
+data/raw/
+
+# --- Python / uv ---
+.venv/
+__pycache__/
+*.py[cod]
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+__marimo__/
+
+# --- Office / Adobe lock and temp files ---
+# Created while a file is open (e.g. ~$titanic.xlsx); never real content.
+~$*
+*.idlk
+
+# --- IDEs ---
+.idea/
+.vscode/
